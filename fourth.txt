@@ -1,4 +1,8 @@
 This is Fourth file added in the main branch..
+<<<<<<< HEAD
 Added new content from main branch..
 Modified the content from rr-branch
+=======
+Trying to do modify this file from rr-branch.. this is the latest file
+>>>>>>> rr-branch
 
